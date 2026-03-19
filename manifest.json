@@ -1,0 +1,47 @@
+{
+  "manifest_version": 3,
+  "name": "飞书Wiki内容提取器",
+  "version": "3.7.1",
+  "description": "飞书 Wiki/Doc 虚拟滚动内容提取，一键复制/导出 TXT/MD。",
+  "icons": {
+    "16": "icon/icon16.png",
+    "32": "icon/icon32.png",
+    "48": "icon/icon48.png",
+    "128": "icon/icon128.png"
+  },
+  "action": {
+    "default_title": "飞书Wiki内容提取器",
+    "default_icon": {
+      "16": "icon/icon16.png",
+      "32": "icon/icon32.png",
+      "48": "icon/icon48.png",
+      "128": "icon/icon128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.feishu.cn/wiki/*",
+        "https://feishu.cn/wiki/*",
+        "https://*.feishu.cn/docx/*",
+        "https://feishu.cn/docx/*",
+        "https://*.feishu.cn/doc/*",
+        "https://feishu.cn/doc/*",
+        "https://*.feishu.cn/docs/*",
+        "https://feishu.cn/docs/*",
+        "https://*.feishu.cn/sheet/*",
+        "https://feishu.cn/sheet/*",
+        "https://*.feishu.cn/base/*",
+        "https://feishu.cn/base/*",
+        "https://*.feishu.cn/slides/*",
+        "https://feishu.cn/slides/*",
+        "https://*.feishu.cn/slide/*",
+        "https://feishu.cn/slide/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_start"
+    }
+  ]
+}
